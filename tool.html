@@ -1,0 +1,13 @@
+<section id="protein"><h2>Protein calculator</h2>
+<p>Enter how many grams of each food you ate, weighed cooked. The total updates as you type.</p>
+<div class="table"><table><thead><tr><th>Food</th><th>Protein per 100 g</th><th>Grams eaten</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="total" aria-live="polite">Total protein: <output id="sum">0 g</output></p>
+<noscript><p>The calculator needs JavaScript. The same figures are in the <a href="everyday-nutrition.html">food guide</a>.</p></noscript>
+<script>
+const foods={{DATA}};
+const body=document.getElementById('rows');
+foods.forEach(f=>{const r=body.insertRow();const name=f.food.replace(/;/g,',');
+r.insertCell().textContent=name+' · '+f.local_name;r.insertCell().textContent=f.protein_g_per_100g+' g';
+const i=document.createElement('input');i.type='number';i.min=0;i.max=5000;i.inputMode='numeric';i.placeholder='0';i.dataset.p=f.protein_g_per_100g;i.setAttribute('aria-label','Grams of '+name);r.insertCell().append(i)});
+body.addEventListener('input',()=>{let s=0;body.querySelectorAll('input').forEach(i=>s+=Math.max(0,+i.value||0)*i.dataset.p/100);document.getElementById('sum').textContent=s.toFixed(1)+' g'});
+</script></section>

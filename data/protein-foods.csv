@@ -1,0 +1,15 @@
+food,local_name,protein_g_per_100g,source
+Chicken breast (grilled; no skin),Murghi,32.0,BNF
+Beef steak (lean; grilled),Gosht,31.0,BNF
+Cod (baked),Machhli,23.9,BNF
+Almonds,Badam,21.1,BNF
+Prawns (cooked),Jheenga,15.4,BNF
+Eggs (boiled),Anda,14.1,BNF
+Lentils (cooked),Masoor daal,9.0,USDA via PMC10201680
+Chickpeas (cooked),Chanay,8.9,USDA via PMC10201680
+Kidney beans (cooked),Lobia / rajma,8.7,USDA via PMC10201680
+Bread (white or brown),Double roti,7.9,BNF
+Mung beans (cooked),Moong daal,7.0,USDA via PMC10201680
+Greek-style yogurt (plain),Gaarha dahi,5.7,BNF
+Low-fat yogurt (plain),Dahi,4.8,BNF
+Whole milk,Doodh,3.4,BNF

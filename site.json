@@ -1,0 +1,13 @@
+{"name":"Pakistan Wellness Basics","tagline":"food, fitness, hair and safe beauty shopping",
+"headline":"Health basics that fit a Pakistani home","intro":"Five short guides and a protein calculator. Key health facts link to their sources, such as the WHO, the NHS or the FDA.",
+"description":"Free guides to everyday nutrition, home fitness, supplement labels, hair care habits and beauty product safety in Pakistan, with a protein calculator.",
+"base_url":"https://revitaglow-seo.github.io/pakistan-wellness-basics/","repo_url":"https://github.com/revitaglow-seo/pakistan-wellness-basics",
+"store":"HealthClub.pk","store_url":"https://healthclub.pk/","store_desc":"an online health and beauty store in Pakistan",
+"reviewed":"1 January 2027","reviewed_iso":"2027-01-01","data":"data/protein-foods.csv","tool_first":false,
+"guides":[
+{"slug":"everyday-nutrition","nav":"Food"},
+{"slug":"home-fitness-plan","nav":"Fitness"},
+{"slug":"supplement-labels","nav":"Supplements","shop":"HealthClub.pk keeps a small range of <a href=\"https://healthclub.pk/product-category/food-supplements/\">food supplements</a>. Use the checklist above on them too."},
+{"slug":"hair-care-habits","nav":"Hair","shop":"Looking for products? See <a href=\"https://healthclub.pk/product-category/hair-care/\">hair care at HealthClub.pk</a>."},
+{"slug":"beauty-product-safety","nav":"Beauty safety","shop":"How our own store handles damaged or wrong parcels: <a href=\"https://healthclub.pk/return-refund-policy/\">HealthClub.pk returns and refunds</a>."}
+]}
